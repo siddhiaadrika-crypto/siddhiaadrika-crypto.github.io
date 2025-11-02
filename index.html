@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadrika Siddhi | MBA (HR) Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Professional Palette:
+           Background: #f8f9fa
+           Main Text: #333
+           Headings: #222
+           Accent: #003366 (Deep Navy)
+        */
+
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(8px);
+            padding: 18px 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            z-index: 1000;
+        }
+        nav a {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            color: #333;
+            text-decoration: none;
+            padding: 10px 18px;
+            margin: 0 8px;
+            border-radius: 6px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #f0f4f8;
+            color: #003366;
+        }
+
+        /* --- Main Container --- */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        /* --- Section Styling --- */
+        section {
+            padding-top: 70px; /* Nav offset */
+            margin-bottom: 50px;
+        }
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.2em;
+            text-align: center;
+            color: #222;
+            margin-bottom: 40px;
+        }
+
+        /* --- 1. Hero Section --- */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            align-items: center;
+            gap: 50px;
+            padding: 40px 0;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            object-fit: cover;
+            margin: 0 auto;
+        }
+        .hero-text h1 {
+            font-size: 3.2em;
+            font-family: 'Poppins', sans-serif;
+            color: #003366;
+            margin: 0 0 10px 0;
+        }
+        .hero-text .subtitle {
+            font-size: 1.3em;
+            font-weight: 500;
+            color: #222;
+            margin-bottom: 20px;
+        }
+        .hero-text .summary {
+            font-size: 1.05em;
+            color: #555;
+            max-width: 600px;
+        }
+
+        /* --- 2. Key Metrics Section --- */
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+        }
+        .metric-item {
+            text-align: center;
+        }
+        .metric-item h3 {
+            font-size: 2.5em;
+            font-family: 'Poppins', sans-serif;
+            color: #003366;
+            margin: 0 0 5px 0;
+        }
+        .metric-item p {
+            margin: 0;
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        /* --- 3. Experience Section --- */
+        .experience-list {
+            display: grid;
+            gap: 30px;
+        }
+        .experience-item {
+            background-color: #fff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .experience-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+        }
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .exp-title h3 {
+            margin: 0;
+            font-size: 1.4em;
+            color: #222;
+        }
+        .exp-title span {
+            font-style: italic;
+            color: #555;
+            font-weight: 500;
+            font-size: 0.95em;
+        }
+        .exp-logo {
+            height: 35px;
+            width: auto;
+            max-width: 100px;
+            object-fit: contain;
+        }
+        .experience-item ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+        .experience-item li {
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        /* --- 4. About Me (Skills/Edu) Section --- */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3em;
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        /* Skill Tags */
+        .skills-list {
+            list-style-type: none;
+            padding-left: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skills-list li {
+            background-color: #f0f4f8;
+            color: #003366;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 0.9em;
+        }
+
+        /* Education List */
+        .education-list {
+            display: grid;
+            gap: 15px;
+        }
+        .education-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #e9ecef;
+        }
+        .education-logo {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        .education-details h5 {
+            margin: 0 0 2px 0;
+            font-size: 1.05em;
+            font-family: 'Inter';
+            font-weight: 700;
+        }
+        .education-details p {
+            margin: 0;
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        /* --- 5. Leadership Section --- */
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .leadership-col ul {
+            padding-left: 20px;
+        }
+        .leadership-col li {
+            margin-bottom: 10px;
+        }
+
+        /* --- CTA Button & Footer --- */
+        .cta-button {
+            display: inline-block;
+            background-color: #003366;
+            color: #fff;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #002244;
+            transform: translateY(-2px);
+        }
+        .center-cta {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 40px 20px;
+            background-color: #222;
+            color: #aaa;
+        }
+        footer p {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+        }
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            margin: 0;
+            border-bottom: 1px dotted #888;
+        }
+        footer a:hover {
+            border-bottom: 1px solid #fff;
+        }
+        footer span {
+            color: #aaa;
+            font-weight: 500;
+            margin: 0 5px;
+        }
+        footer span.footer-text {
+            color: #fff; 
+        }
+
+        /* --- Animations --- */
+        .hidden {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-image {
+                max-width: 250px;
+                margin-bottom: 20px;
+            }
+            .hero h1 {
+                font-size: 2.8em;
+            }
+            .metrics {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .about-grid, .leadership-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .exp-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            nav a {
+                padding: 8px 6px;
+                margin: 0 1px;
+                font-size: 0.9em;
+            }
+            section {
+                padding-top: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#metrics">Key Metrics</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <section id="home" class="hero hidden">
+            <img src="aadrika_siddhi.jpg" alt="Aadrika Siddhi" class="hero-image">
+            <div class="hero-text">
+                <h1>Aadrika Siddhi</h1>
+                <p class="subtitle">MBA, Human Resources</p>
+                <p class="summary">
+                    MBA candidate with a background in Psychology, passionate about enhancing employee well-being and building empathetic, data-driven workplace cultures.
+                </p>
+                <a href="#contact" class="cta-button">Get in Touch</a>
+            </div>
+        </section>
+
+        <section id="metrics" class="hidden">
+            <div class="metrics">
+                <div class="metric-item">
+                    <h3>650+</h3>
+                    <p>Employees impacted by strategic skill-building plan</p>
+                </div>
+                <div class="metric-item">
+                    <h3>25%</h3>
+                    <p>Reduction in average hiring cycle for a fast-scaling startup</p>
+                </div>
+                <div class="metric-item">
+                    <h3>15%</h3>
+                    <p>Improvement in policy review turnaround at CARA</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <div class="experience-list">
+                
+                <div class="experience-item hidden">
+                    <div class="exp-header">
+                        <div class="exp-title">
+                            <h3>Summer HR Intern</h3>
+                            <span>Shadowfax Technologies Ltd. (Jul 2025 – Sept 2025)</span>
+                        </div>
+                        <img src="shadowfax_logo.png" alt="Shadowfax Logo" class="exp-logo">
+                    </div>
+                    <ul>
+                        <li>Designed a skill-building intervention plan impacting <strong>650+ employees</strong> by conducting structured interviews with 6 managers.</li>
+                        <li>Proposed change interventions expected to improve leadership capability scores by <strong>20%</strong>.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item hidden">
+                    <div class="exp-header">
+                        <div class="exp-title">
+                            <h3>HR Intern</h3>
+                            <span>The Weekend Story (Oct 2022 – Dec 2022)</span>
+                        </div>
+                    </div>
+                    <ul>
+                        <li>Managed end-to-end recruitment for <strong>50+ candidates</strong> in a fast-scaling startup.</li>
+                        <li>Reduced the average hiring cycle by <strong>25%</strong> and boosted selection efficiency by <strong>30%</strong>.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item hidden">
+                    <div class="exp-header">
+                        <div class="exp-title">
+                            <h3>Intern</h3>
+                            <span>Child Adoption Resource Authority (CARA) (Jun 2023 – Jul 2023)</span>
+                        </div>
+                        <img src="cara_logo.png" alt="CARA Logo" class="exp-logo">
+                    </div>
+                    <ul>
+                        <li>Analyzed <strong>1,000+ adoption case reports</strong>, streamlining review turnaround by <strong>15%</strong>.</li>
+                        <li>Contributed key findings that were used in <strong>3 updated adoption policy guidelines</strong>.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-grid hidden">
+                <div>
+                    <h4>Skills & Competencies</h4>
+                    <ul class="skills-list">
+                        <li>HR Analytics</li>
+                        <li>Power BI</li>
+                        <li>Orange Tool</li>
+                        <li>MS Office Suite</li>
+                        <li>Talent Acquisition</li>
+                        <li>Employee Engagement</li>
+                        <li>Policy Analysis</li>
+                        <li>Agile Mindset</li>
+                        <li>I/O Psychology</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Education</h4>
+                    <div class="education-list">
+                        <div class="education-item">
+                            <img src="aim_logo.png" alt="AIM Kolkata Logo" class="education-logo">
+                            <div class="education-details">
+                                <h5>Master of Business Administration (HR)</h5>
+                                <p>Army Institute of Management, Kolkata (2024-2026)</p>
+                            </div>
+                        </div>
+                        <div class="education-item">
+                            <img src="jmc_logo.png" alt="JMC Delhi Logo" class="education-logo">
+                            <div class="education-details">
+                                <h5>Bachelor of Arts in Psychology & Philosophy</h5>
+                                <p>Jesus and Mary College, Delhi University (2020-2023)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-cta hidden">
+                <a href="Aadrika.CV.pdf" download class="cta-button">Download Full CV</a>
+            </div>
+        </section>
+
+        <section id="leadership" class="hidden">
+            <h2>Leadership & Research</h2>
+            <div class="leadership-grid">
+                <div class="leadership-col">
+                    <h4>Leadership & Engagement</h4>
+                    <ul>
+                        <li><strong>HR Club Coordinator, AIM Kolkata:</strong> Organized learning sessions for MBA batches.</li>
+                        <li><strong>Consultant, 180 Degrees JMC:</strong> Designed reopening plan for schools with Barefoot Edu Foundation.</li>
+                        <li><strong>Head of Sponsorship, Sunny Mugs Society:</strong> Led collaborations and raised funds for COVID-19 relief.</li>
+                    </ul>
+                </div>
+                <div class="leadership-col">
+                    <h4>Academic Research</h4>
+                    <ul>
+                        <li><strong>Work Attitudes: Start-Up vs. MNC:</strong> Quantitative research project.</li>
+                        <li><strong>Intergenerational Work Motivation:</strong> Qualitative study on employee motivation.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>Let's Connect</p>
+        <a href="mailto:siddhi.aadrika@gmail.com">siddhi.aadrika@gmail.com</a>
+        <span>&nbsp; | &nbsp;</span>
+        <span class="footer-text">+91 9821818541</span>
+        <span>&nbsp; | &nbsp;</span>
+        <a href="https://linkedin.com/in/" target="_blank">LinkedIn</a>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 }); // Trigger when 10% of the element is visible
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+
+</body>
+</html>
